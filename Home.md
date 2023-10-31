@@ -1,7 +1,7 @@
 ## Welcome to the Profitbase Risk Matrix wiki!
 
 ### Table of content:
-* [Home] (https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Home/)
+* [Home](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Home/)
 * Getting Started:
 * [Getting the visual](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Getting-the-visual)
 * [Security](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Security)

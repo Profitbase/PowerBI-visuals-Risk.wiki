@@ -2,7 +2,7 @@
 
 ### Table of content:
 * [Home](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Home/)
-* Getting Started:
+* [Getting Started}(https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Getting-Started)
 * [Getting the visual](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Getting-the-visual)
 * [Security](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Security)
 * [Colors](https://github.com/Profitbase/PowerBI-visuals-Risk/wiki/Colors)

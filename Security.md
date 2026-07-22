@@ -1,6 +1,6 @@
 This Security Statement is aimed at providing you with information about the measures put in place to ensure your data is handled securely by the Risk Matrix. Risk data is highly sensitive information, and we are committed to protecting your data from any unwanted or unauthorized access.
 
-### 1. Certified by Microsoft _(Pending)_
+### 1. Certified by Microsoft
 Risk Matrix by Profitbase is certified by Microsoft. This means that the visual is tested by Microsoft to verify 
 that it doesn't access external services or resources, and that it follow secure coding patterns and guidelines.
 
